@@ -1,3 +1,5 @@
+Welcome to the Auto-News documentation (WIP)
+
 # Features
 - [[Content Aggregation]]
 - [[Content Filtering]]
