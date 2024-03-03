@@ -1,4 +1,8 @@
-Welcome to the Auto-News documentation (WIP)
+Auto-News Documentation (WIP)
+====
+
+<img src="https://github.com/finaldie/auto-news/assets/1088543/ca046ce6-17e5-4fcf-b5a3-6444ad69af3c" width="70%"/>
+
 
 # Intro Videos
 - [Auto-News: Introduction](https://www.youtube.com/watch?v=hKFIyfAF4Z4)
