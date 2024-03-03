@@ -1,8 +1,8 @@
 Welcome to the Auto-News documentation (WIP)
 
 # Intro Videos
-- [Introducing Auto-News](https://www.youtube.com/watch?v=hKFIyfAF4Z4)
-- [Data flows](https://www.youtube.com/watch?v=WAGlnRht8LE)
+- [Auto-News: Introduction](https://www.youtube.com/watch?v=hKFIyfAF4Z4)
+- [Auto-News: Data flows](https://www.youtube.com/watch?v=WAGlnRht8LE)
 
 # Features
 - [[Content Aggregation]]
