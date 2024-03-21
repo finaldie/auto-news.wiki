@@ -11,10 +11,11 @@ Auto-News Documentation (WIP)
 - [Auto-News: Data flows](https://www.youtube.com/watch?v=WAGlnRht8LE)
 
 # Features
+- [[Customized RSS/Reddit List]]
 - [[Content Aggregation]]
 - [[Content Filtering]]
-- [[Auto-generated TODO List]]
 - [[Journal]]
+- [[Auto-generated TODO List]]
 - [[Deepdive (Experimental)]]
 
 
