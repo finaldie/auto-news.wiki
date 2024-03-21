@@ -1,6 +1,8 @@
 Auto-News Documentation (WIP)
 ====
 
+<img src="https://github.com/finaldie/auto-news/assets/1088543/6254176c-f7eb-4ffa-bbd7-3bb10f5e53f2" width="70%"/>
+
 <img src="https://github.com/finaldie/auto-news/assets/1088543/ca046ce6-17e5-4fcf-b5a3-6444ad69af3c" width="70%"/>
 
 
