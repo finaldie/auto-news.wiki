@@ -1,4 +1,4 @@
-Auto-News Documentation (WIP)
+Auto-News Documentation
 ====
 
 <img src="https://github.com/finaldie/auto-news/assets/1088543/6254176c-f7eb-4ffa-bbd7-3bb10f5e53f2" width="70%"/>
