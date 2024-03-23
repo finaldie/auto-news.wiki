@@ -139,11 +139,11 @@ Any issues, feel free to drop one on [Open Issue](https://github.com/finaldie/au
 ## Operations
 ### Kubernetes Port-Forwarding
 
-| Service | Command |
-| ---     | ---     |
-| Airflow | kubectl port-forward service/auto-news-webserver 8080:8080 --namespace auto-news --address=0.0.0.0 |
-| Milvus  | kubectl port-forward service/auto-news-milvus-attu -n auto-news 9100:3001 --address=0.0.0.0 |
-| Adminer | kubectl port-forward service/auto-news-adminer -n auto-news 8070:8080 --address=0.0.0.0 |
+| Service | Command | Browser URL |
+| ---     | ---     | ---         |
+| Airflow | kubectl port-forward service/auto-news-webserver 8080:8080 --namespace auto-news --address=0.0.0.0 | [http://localhost:8080](http://localhost:8080) |
+| Milvus  | kubectl port-forward service/auto-news-milvus-attu -n auto-news 9100:3001 --address=0.0.0.0 | [http://localhost:9100](http://localhost:9100) |
+| Adminer | kubectl port-forward service/auto-news-adminer -n auto-news 8070:8080 --address=0.0.0.0 | [http://localhost:8070](http://localhost:8070) |
 
 ### Upgrading
 To upgrade to the latest version from the [auto-news](https://github.com/finaldie/auto-news) release, run:
