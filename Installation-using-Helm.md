@@ -1,7 +1,9 @@
-Auto-news loves [Kubernetes](https://kubernetes.io/) (aka `k8s`), to deploy [auto-news](https://github.com/finaldie/auto-news) on Kubernetes, we can do it via either [Helm](https://helm.sh/) or [ArgoCD](https://argo-cd.readthedocs.io/en/stable/). This page, we are focusing on [Helm](https://helm.sh/) path.
+Auto-news loves [Kubernetes](https://kubernetes.io/) (`k8s`), to deploy [auto-news](https://github.com/finaldie/auto-news) backend on Kubernetes, we can do it via either [Helm](https://helm.sh/) or [ArgoCD](https://argo-cd.readthedocs.io/en/stable/). This page, we are focusing on [Helm](https://helm.sh/) path.
 
 ## Before Start
-We assume that we already have the K8s environment and the client machine that can connect to and operate it.
+We assume that we already:
+* Have the K8s environment and the client machine that can connect to and operate it (also `kubectl` installed)
+* Have Created a Notion page and enabled `page connection` for auto-news backend (We need to notion page id and permission for the rest of the setup)
 
 ## Install Helm
 Follow the [Helm installation guide](https://helm.sh/docs/intro/install/), and pick one of the installation methods for the environment.
@@ -32,15 +34,26 @@ Run the below command to create a namespace `auto-news`
 make k8s-namespace-create
 ```
 
+Verification:
+```bash
+❯ kubectl get namespace | grep auto-news
+auto-news              Active   28h
+```
+
 ### 3. Secret Creation
 
 ```bash
 make k8s-secret-create
 ```
 
+Verification:
+```bash
+❯ kubectl get secret -n auto-news | grep airflow-secrets
+airflow-secrets                    Opaque               13     19h
+```
 
 ### 4. Build Docker image (Optional)
-We can skip this if we don't want to build a customized image, the default image can be found on [Dockerhub](https://hub.docker.com/repository/docker/finaldie/auto-news/general).
+Skip this if we don't want to build a customized image, the default image can be found on [Dockerhub](https://hub.docker.com/repository/docker/finaldie/auto-news/general).
 
 If we still want to build a customized image and use it for the deployment, follow the below steps:
 
@@ -75,6 +88,15 @@ make k8s-helm-install
 ```bash
 make k8s-airflow-dags-enable
 ```
+
+### 7. Verify Notion Inbox Page
+
+If everything goes right, we will see the necessary sub-pages created, continue to set up the RSS list/Reddit list, and enjoy the peace of reading experience in the journey.
+
+<img src="https://github.com/finaldie/auto-news/assets/1088543/bb72abf3-2675-4806-92a7-b885edc7a159" width="60%"/>
+
+
+Any issues, feel free to drop one on [Open Issue](https://github.com/finaldie/auto-news/issues)
 
 ## Operations
 ### Kubernetes Port-Forwarding
