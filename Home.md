@@ -20,4 +20,8 @@ Auto-News Documentation
 
 
 # Installation
-- [[Docker Installation]]
+## Docker-compose
+- [[Installation using Docker-compose|Docker Installation]]
+
+## Kubernetes
+- [[Installation using Helm]]
