@@ -83,11 +83,49 @@ airflow:
 make k8s-helm-install
 ```
 
+Verification:
+```bash
+❯ k get pods -n auto-news
+NAME                                          READY   STATUS      RESTARTS   AGE
+auto-news-statsd-6f64d89f4f-qpq5h             1/1     Running     0          19h
+auto-news-milvus-attu-5b8c94484d-gjgwt        1/1     Running     0          19h
+auto-news-minio-3                             1/1     Running     0          19h
+auto-news-minio-1                             1/1     Running     0          19h
+auto-news-minio-0                             1/1     Running     0          19h
+auto-news-minio-2                             1/1     Running     0          19h
+auto-news-redis-0                             1/1     Running     0          19h
+auto-news-postgresql-0                        1/1     Running     0          19h
+auto-news-milvus-standalone-8475ccfd5-5v4jd   1/1     Running     0          19h
+auto-news-mysql-0                             2/2     Running     0          19h
+auto-news-redis-master-0                      1/1     Running     0          4h43m
+auto-news-redis-replicas-2                    1/1     Running     0          4h43m
+auto-news-etcd-2                              1/1     Running     0          4h43m
+auto-news-redis-replicas-1                    1/1     Running     0          4h42m
+auto-news-redis-replicas-0                    1/1     Running     0          4h41m
+auto-news-etcd-1                              1/1     Running     0          4h41m
+auto-news-etcd-0                              1/1     Running     0          4h40m
+auto-news-worker-0                            2/2     Running     0          4h39m
+auto-news-scheduler-5f8d65589b-p642q          2/2     Running     0          4h43m
+auto-news-webserver-556676647-4mnlk           1/1     Running     0          4h43m
+auto-news-scheduler-5f8d65589b-25mqs          2/2     Running     0          4h35m
+auto-news-triggerer-0                         2/2     Running     0          3h25m
+auto-news-triggerer-1                         2/2     Running     0          3h25m
+auto-news-adminer-5c754b9554-9cg89            1/1     Running     0          144m
+airflow-init-user-b6k9f                       0/1     Completed   0          111m
+```
+
 ### 6. Enable Airflow DAGs
 
 ```bash
 make k8s-airflow-dags-enable
 ```
+
+Verification all DAGs are enabled (except `upgrade` one):
+- Enable port-forwarding: `kubectl port-forward service/auto-news-webserver 8080:8080 --namespace auto-news`
+- Then open URL [http://localhost:8080](http://localhost:8080) from Browser
+
+<img src="https://github.com/finaldie/auto-news/assets/1088543/f8e68d09-72aa-4610-a50d-088fb928b91d" width="80%"/>
+
 
 ### 7. Verify Notion Inbox Page
 
@@ -106,3 +144,12 @@ Any issues, feel free to drop one on [Open Issue](https://github.com/finaldie/au
 | Airflow | kubectl port-forward service/auto-news-webserver 8080:8080 --namespace auto-news --address=0.0.0.0 |
 | Milvus  | kubectl port-forward service/auto-news-milvus-attu -n auto-news 9100:3001 --address=0.0.0.0 |
 | Adminer | kubectl port-forward service/auto-news-adminer -n auto-news 8070:8080 --address=0.0.0.0 |
+
+### Upgrading
+To upgrade to the latest version from the [auto-news](https://github.com/finaldie/auto-news) release, run:
+
+```bash
+# On the root directory of auto-news
+> git pull
+> make k8s-helm-install
+```
