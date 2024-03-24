@@ -151,5 +151,10 @@ To upgrade to the latest version from the [auto-news](https://github.com/finaldi
 ```bash
 # At the root directory of auto-news
 > git pull
+
+# Remove the latest completed airflow-init-user job first
+> kubectl delete job -n auto-news airflow-init-user
+
+# Install latest release
 > make k8s-helm-install
 ```
