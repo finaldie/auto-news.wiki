@@ -20,7 +20,7 @@ make helm-repo-update
 make prepare-env
 ```
 
-Now, we have the default env file at `build/.env`, fill the necessary environment vars same as [Installation via docker-compose](https://github.com/finaldie/auto-news/wiki/Docker-Installation#backend-create-environment-file)
+Now, we have the default env file at `build/.env.k8s`, fill the necessary environment vars the same as [Installation via docker-compose](https://github.com/finaldie/auto-news/wiki/Docker-Installation#backend-create-environment-file)
 
 Then, we create the env file only for `k8s`, here we won't save the confidential tokens/passwords into Docker image, instead, we will store them as [Kubernetes Secret](https://kubernetes.io/docs/concepts/configuration/secret/)
 ```bash
