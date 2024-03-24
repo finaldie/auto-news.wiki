@@ -149,7 +149,7 @@ Any issues, feel free to drop one on [Open Issue](https://github.com/finaldie/au
 To upgrade to the latest version from the [auto-news](https://github.com/finaldie/auto-news) release, run:
 
 ```bash
-# On the root directory of auto-news
+# At the root directory of auto-news
 > git pull
 > make k8s-helm-install
 ```
