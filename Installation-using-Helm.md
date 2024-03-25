@@ -53,7 +53,7 @@ airflow-secrets                    Opaque               13     19h
 ```
 
 ### 4. Build Docker image (Optional)
-Skip this if we don't want to build a customized image, the default image can be found on [Dockerhub](https://hub.docker.com/repository/docker/finaldie/auto-news/general).
+Skip this if we don't want to build a customized image, the default image can be found on [Dockerhub](https://hub.docker.com/r/finaldie/auto-news).
 
 If we still want to build a customized image and use it for the deployment, follow the below steps:
 
