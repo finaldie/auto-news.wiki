@@ -25,3 +25,4 @@ Auto-News Documentation
 
 ## Kubernetes
 - [[Installation using Helm]]
+- [[Installation using ArgoCD]]
