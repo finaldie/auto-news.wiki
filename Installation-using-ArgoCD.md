@@ -1,0 +1,1 @@
+Install Auto-news using ArgoCD.
