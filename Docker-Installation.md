@@ -20,6 +20,8 @@ Checkout the repo and copy `.env.template` to `build/.env`, then fill up the env
 * [Optional] Vars with `TWITTER_` prefix
 
 ## [Backend] Build Services
+Notes: All below `make` command are executed in the root of the `auto-news` source code folder.
+
 ```bash
 make deps && make build && make deploy && make init
 ```
