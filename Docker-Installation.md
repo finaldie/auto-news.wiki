@@ -60,3 +60,40 @@ Readings
 Go to Notion `ToRead` database page, all the data will flow into this database later on, create the database views for different sources to help us organize flows easier. E.g. Tweets, Articles, YouTube, RSS, etc
 
 Now, enjoy and have fun.
+
+
+## Operations
+### [Monitoring] Control Panel
+For troubleshooting, we can use the URLs below to access the services and check the logs and data
+
+| Service | Role            | Panel URL             |
+| ---     | ---             | ---                   |
+| Airflow | Orchestration   | http://localhost:8080 |
+| Milvus  | Vector Database | http://localhost:9100 |
+| Adminer | DB accessor     | http://localhost:8070 |
+
+### Stop/Restart Services
+In case we want, apply the following commands from the codebase folder.
+
+```bash
+# stop
+make stop
+
+# restart
+make stop && make start
+```
+
+### Redeploy `.env` and DAGs
+```bash
+make stop && make init && make start
+```
+
+### Upgrade to the latest code
+```bash
+make upgrade && make stop && make init && make start
+```
+
+### Rebuild Docker Images
+```bash
+make stop && make build && make init && make start
+```
