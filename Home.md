@@ -25,7 +25,7 @@ Powered by the `auto-news`, users could download the App from `App Store` or `Go
 
 Go check the details at the [App official website](https://dotsfy.com/dots-agent/), or directly download the App from:
 * [![iOS](https://img.shields.io/itunes/v/6481704531)](https://apps.apple.com/app/dots-agent/id6481704531)
-* [![Android](https://img.shields.io/badge/Google_Play-v1.0-blue)](https://play.google.com/store/apps/details?id=com.dotsfy.dotsagent)
+* [![Android](https://img.shields.io/badge/Google_Play-v1.1.2-blue)](https://play.google.com/store/apps/details?id=com.dotsfy.dotsagent)
 
 
 ## Self-Hosted
