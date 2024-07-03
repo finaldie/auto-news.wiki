@@ -39,8 +39,9 @@ Go check the details at the [App official website](https://dotsfy.com/dots-agent
 | Memory    | 6GB                  | 16GB         |
 | Disk      | 20GB                 | 100GB        |
 
-### Docker-compose
+### Docker-based
 - [[Installation using Docker-compose|Docker Installation]]
+- [[Installation using Portainer]]
 
 ### Kubernetes
 - [[Installation using Helm]]
