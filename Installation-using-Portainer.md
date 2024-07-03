@@ -9,14 +9,14 @@
 * [Optional] [Twitter Developer Tokens](https://developer.twitter.com/en), **Paid Account Only**
 
 
-## [UI] Create Notion Entry Page
+## Create Notion Entry Page
 
 First of all, go to [Notion](https://www.notion.so/), create a page as the main entry (For example `Readings` page), and enable Notion `Integration` for this page
 
 ![image](https://github.com/finaldie/auto-news/assets/1088543/8c09bac2-a292-4151-8d6d-9cf7156806c9)
 
 
-## [Backend] Create Environment File
+## Create Environment File
 Checkout the repo and copy `.env.template` to `build/.env`, then fill up the environment vars:
 * `NOTION_TOKEN`
 * `NOTION_ENTRY_PAGE_ID`
