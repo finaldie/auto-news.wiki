@@ -1,11 +1,13 @@
 ## Preparison
 * [Required] [Docker](https://www.docker.com/)
 * [Required] [Notion Token](https://www.notion.so/my-integrations)
-* [Required] [OpenAI API KEY](https://openai.com/blog/openai-api)
+* [Optional] [OpenAI API KEY](https://openai.com/blog/openai-api)
 * [Optional] [Google API KEY](https://makersuite.google.com/app/apikey)
+* [Optional] [Ollama](https://ollama.com/) service (Open source models)
 * [Optional] [Notion Web Clipper](https://chrome.google.com/webstore/detail/notion-web-clipper/knheggckgoiihginacbkhaalnibhilkk) Highly Recommended! 
 * [Optional] [Reddit Tokens](https://www.reddit.com/prefs/apps)
 * [Optional] [Twitter Developer Tokens](https://developer.twitter.com/en), **Paid Account Only**
+
 
 ## [UI] Create Notion Entry Page
 
@@ -19,11 +21,24 @@ Checkout the repo and copy `.env.template` to `build/.env`, then fill up the env
 * [Optional] `REDDIT_CLIENT_ID` and `REDDIT_CLIENT_SECRET`
 * [Optional] Vars with `TWITTER_` prefix
 
-## [Backend] Build Services
-Notes: All below `make` command are executed in the root of the `auto-news` source code folder.
+Double check `LLM_PROVIDER=xxx`, default is `openai`, we could switch to Google Gemini or Ollama, also fill the values accordingly, e.g.
+* *LLM_PROVIDER=openai*:
+  * OPENAI_API_KEY=sk-xxx
+  * OPENAI_MODEL=gpt-3.5-turbo-0125
+* *LLM_PROVIDER=google*:
+  * GOOGLE_MODEL=gemini-1.5-flash-latest
+  * GOOGLE_API_KEY=xxx
+* *LLM_PROVIDER=ollama*
+  * OLLAMA_MODEL=llama3
+  * OLLAMA_URL=http://<ollama_hostname>:11434
+
+**Notes:** Replace `<ollama_hostname>` with the actual Ollama service hostname, and make sure the node is accessible.
+
+## [Backend] Deploy Services
+Notes: All `make` commands below are executed at the root of the `auto-news` source code folder.
 
 ```bash
-make deps && make build && make deploy && make init
+make deps && make deploy
 ```
 
 ## [Backend] Start Services
@@ -31,7 +46,7 @@ make deps && make build && make deploy && make init
 make start
 ```
 
-Now, the services are up and running, it will pull sources every hour.
+Now that the services are up and running, it will pull sources every hour.
 
 ## [UI] Set up Notion Tweet/RSS/Reddit list
 
@@ -64,7 +79,7 @@ Now, enjoy and have fun.
 
 ## Operations
 ### [Monitoring] Control Panel
-For troubleshooting, we can use the URLs below to access the services and check the logs and data
+For troubleshooting, we can use the URLs below to access the services and check the logs and data.
 
 | Service | Role            | Panel URL             |
 | ---     | ---             | ---                   |
@@ -73,27 +88,27 @@ For troubleshooting, we can use the URLs below to access the services and check 
 | Adminer | DB accessor     | http://localhost:8070 |
 
 ### Stop/Restart Services
-In case we want, apply the following commands from the codebase folder.
-
 ```bash
-# stop
+# Stop all services
 make stop
 
-# restart
+# Restart all services
 make stop && make start
 ```
 
 ### Redeploy `.env` and DAGs
+Modify build/.env, then:
+
 ```bash
-make stop && make init && make start
+make stop && make start
 ```
 
 ### Upgrade to the latest code
 ```bash
-make upgrade && make stop && make init && make start
+git pull && make stop && make start
 ```
 
 ### Rebuild Docker Images
 ```bash
-make stop && make build && make init && make start
+make stop && make build && make start
 ```
