@@ -62,7 +62,7 @@ And go back to Notion main entry page, we will see the following sub-pages are c
 
 ![image](https://github.com/finaldie/auto-news/assets/1088543/e6aea636-1a26-4d53-843f-a842c9100074)
 
-# Post Setup
+## Post Setup
 - [Setup RSS/Reddit list](https://github.com/finaldie/auto-news/wiki/Docker-Installation#ui-set-up-notion-tweetrssreddit-list)
 - [Setup Notion Database Views](https://github.com/finaldie/auto-news/wiki/Docker-Installation#ui-set-up-notion-database-views)
 
