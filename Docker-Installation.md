@@ -72,7 +72,7 @@ Readings
 - Go to `Tweet_List` page, and fill in the Tweet screen names (Tips: **Paid Account Only**)
 
 ## [UI] Set up Notion database views
-Go to Notion `ToRead` database page, all the data will flow into this database later on, create the database views for different sources to help us organize flows easier. E.g. Tweets, Articles, YouTube, RSS, etc
+Go to Notion `ToRead` database page; all the data will flow into this database later on; create the database views for different sources to help us organize flows more easily. E.g. Tweets, Articles, YouTube, RSS, etc
 
 Now, enjoy and have fun.
 
