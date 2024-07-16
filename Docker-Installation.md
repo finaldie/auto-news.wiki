@@ -32,6 +32,14 @@ Double check `LLM_PROVIDER=xxx`, default is `openai`, we could switch to Google 
   * OLLAMA_MODEL=llama3
   * OLLAMA_URL=http://<ollama_hostname>:11434
 
+Check `EMBEDDING_PROVIDER=xxx`, default is `openai`, we could switch to HuggingFace or Ollama as the provider, also modify the `EMBEDDING_MODEL` accordingly (Tips: For huggingface and Ollama, Make sure the embedding models are pre-downloaded and ready to use). e.g.
+* *EMBEDDING_PROVIDER=openai*
+  * EMBEDDING_MODEL=text-embedding-ada-002
+* *EMBEDDING_PROVIDER=hf*
+  * EMBEDDING_MODEL=all-MiniLM-L6-v2
+* *EMBEDDING_PROVIDER=ollama*
+  * EMBEDDING_MODEL=nomic-embed-text
+
 **Notes:** Replace `<ollama_hostname>` with the actual Ollama service hostname, and make sure the node is accessible.
 
 ## [Backend] Deploy Services
