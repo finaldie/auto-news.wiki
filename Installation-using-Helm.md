@@ -158,3 +158,11 @@ To upgrade to the latest version from the [auto-news](https://github.com/finaldi
 # Install latest release
 > make k8s-helm-install
 ```
+
+### Modify Env Vars
+After modify values in `build/.env`, we need to re-create the k8s secret and restart the service
+
+```bash
+make k8s-secret-delete && make k8s-secret-create
+make k8s-helm-uninstall && k8s-helm-install
+```
