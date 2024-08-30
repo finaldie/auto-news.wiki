@@ -95,6 +95,20 @@ For troubleshooting, we can use the URLs below to access the services and check 
 | Milvus  | Vector Database | http://localhost:9100 |
 | Adminer | DB accessor     | http://localhost:8070 |
 
+Go to `http://localhost:8080`, use the default Airflow account and password `airflow` to login (To change it, modify `_AIRFLOW_WWW_USER_USERNAME` and `_AIRFLOW_WWW_USER_PASSWORD:` in the `docker/docker-compose.yaml` file):
+
+<img src="https://github.com/user-attachments/assets/de8880b0-12df-46fa-9291-7e29aeb05772" width=600 />
+
+Go to `http://localhost:8070`, use the below default account to sign-in the database accessor (To change it, modify `MYSQL__` env vars from `build/.env` file):
+
+<img src="https://github.com/user-attachments/assets/2a76fc41-8d48-43c1-96fd-29300ab92c88" width=600 />
+
+Go to `http://localhost:9100`, click `Connect` button to login to the Milvus vector database management UI
+
+<img src="https://github.com/user-attachments/assets/ed0d24a5-41e1-4efd-b2d3-97598d538a11" width=600 />
+
+
+
 ### Stop/Restart Services
 ```bash
 # Stop all services
@@ -108,12 +122,12 @@ make stop && make start
 Modify build/.env, then:
 
 ```bash
-make stop && make start
+make stop && make deploy && make start
 ```
 
 ### Upgrade to the latest code
 ```bash
-git pull && make stop && make start
+git pull && make stop && make deploy && make start
 ```
 
 ### Rebuild Docker Images
