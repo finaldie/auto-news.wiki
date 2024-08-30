@@ -32,7 +32,7 @@ Double check `LLM_PROVIDER=xxx`, default is `openai`, we could switch to Google 
   * OLLAMA_MODEL=llama3
   * OLLAMA_URL=http://<ollama_hostname>:11434
 
-Check `EMBEDDING_PROVIDER=xxx`, default is `openai`, we could switch to HuggingFace or Ollama as the provider, also modify the `EMBEDDING_MODEL` accordingly (Tips: For huggingface and Ollama, Make sure the embedding models are pre-downloaded and ready to use). e.g.
+Check `EMBEDDING_PROVIDER=xxx`, default is `openai`, we could switch to HuggingFace or Ollama as the provider, and also modify the `EMBEDDING_MODEL` accordingly (Tips: For Huggingface and Ollama, Make sure the embedding models are pre-downloaded and ready to use). e.g.
 * *EMBEDDING_PROVIDER=openai*
   * EMBEDDING_MODEL=text-embedding-ada-002
 * *EMBEDDING_PROVIDER=hf*
@@ -54,7 +54,7 @@ make deps && make deploy
 make start
 ```
 
-Now that the services are up and running, it will pull sources every hour.
+Now that the services are running, it will pull sources every hour.
 
 ## [UI] Set up Notion Tweet/RSS/Reddit list
 
@@ -76,11 +76,11 @@ Readings
 ```
 
 - Go to `RSS_List` page, and fill in the RSS name and URL
-- Go to `Reddit_List` page, and fill the subreddit names
+- Go to `Reddit_List` page, and fill in the subreddit names
 - Go to `Tweet_List` page, and fill in the Tweet screen names (Tips: **Paid Account Only**)
 
 ## [UI] Set up Notion database views
-Go to Notion `ToRead` database page; all the data will flow into this database later on; create the database views for different sources to help us organize flows more easily. E.g. Tweets, Articles, YouTube, RSS, etc
+Go to the Notion `ToRead` database page; all the data will flow into this database later on. Create the database views for different sources to help us organize flows more easily, E.g., Tweets, Articles, YouTube, RSS, etc. You may want to watch this [video](https://www.youtube.com/watch?v=hKFIyfAF4Z4&t=77s) to get an initial idea of how to define your personal database views that you customize yourself.
 
 Now, enjoy and have fun.
 
@@ -95,15 +95,15 @@ For troubleshooting, we can use the URLs below to access the services and check 
 | Milvus  | Vector Database | http://localhost:9100 |
 | Adminer | DB accessor     | http://localhost:8070 |
 
-Go to `http://localhost:8080`, use the default Airflow account and password `airflow` to login (To change it, modify `_AIRFLOW_WWW_USER_USERNAME` and `_AIRFLOW_WWW_USER_PASSWORD:` in the `docker/docker-compose.yaml` file):
+Go to `http://localhost:8080`, and use the default Airflow account and password `airflow` to log in (To change it, modify `_AIRFLOW_WWW_USER_USERNAME` and `_AIRFLOW_WWW_USER_PASSWORD:` in the `docker/docker-compose.yaml` file):
 
 <img src="https://github.com/user-attachments/assets/de8880b0-12df-46fa-9291-7e29aeb05772" width=600 />
 
-Go to `http://localhost:8070`, use the below default account to sign-in the database accessor (To change it, modify `MYSQL__` env vars from `build/.env` file):
+Go to `http://localhost:8070`, and use the below default account to sign in to the database accessor (To change it, modify `MYSQL__` env vars from `build/.env` file):
 
 <img src="https://github.com/user-attachments/assets/2a76fc41-8d48-43c1-96fd-29300ab92c88" width=600 />
 
-Go to `http://localhost:9100`, click `Connect` button to login to the Milvus vector database management UI
+Go to `http://localhost:9100`, and click `Connect` button to log in to the Milvus vector database management UI
 
 <img src="https://github.com/user-attachments/assets/ed0d24a5-41e1-4efd-b2d3-97598d538a11" width=600 />
 
