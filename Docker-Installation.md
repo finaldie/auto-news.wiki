@@ -81,6 +81,10 @@ Readings
 - Go to `Reddit_List` page, and fill in the subreddit names
 - Go to `Tweet_List` page, and fill in the Tweet screen names (Tips: **Paid Account Only**)
 
+<img src="https://github.com/user-attachments/assets/8a49b9af-c7e9-4592-afad-debb767f9ae9" width=600 />
+<img src="https://github.com/user-attachments/assets/bf7f448d-234b-4d1f-b5be-5f958f915d01" width=600 />
+
+
 ## [UI] Set up Notion database views
 Go to the Notion `ToRead` database page; all the data will flow into this database later on. Create the database views for different sources to help us organize flows more easily, E.g., Tweets, Articles, YouTube, RSS, etc. You may want to watch this [video](https://www.youtube.com/watch?v=hKFIyfAF4Z4&t=77s) to get an initial idea of how to define your personal database views that you customize yourself.
 
